@@ -1,0 +1,1 @@
+page side bare
