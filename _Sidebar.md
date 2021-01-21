@@ -3,7 +3,7 @@
 * <details>
   <summary>Démarrage</summary>
 
-    * [Mécanique](https://github.com/ESTIASYSTEM/Kubot/wiki/Montage-du-kubot)
+    * [Montage](https://github.com/ESTIASYSTEM/Kubot/wiki/Montage-du-kubot)
 
 </details>
 
